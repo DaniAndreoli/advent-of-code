@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+
+# El autor pide no publicar los inputs ni el texto de los puzzles
+input.txt
