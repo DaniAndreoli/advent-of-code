@@ -1,0 +1,1 @@
+export type IdCount = { readonly id: number; readonly count: number };
