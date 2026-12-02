@@ -12,11 +12,11 @@ Sitio: https://adventofcode.com. Ediciones anteriores disponibles en `https://ad
 Requiere Node 22.6 o superior. Correr desde esta carpeta, después de `npm install`.
 
 - `npm run nuevo -- 2026 2`: crea `2026/day02/` desde `plantilla/`.
-- `npm test`: corre los ejemplos de los enunciados (`solution.test.ts`).
+- `npm test`: corre los casos de prueba propios de cada día (`solution.test.ts`).
 - `npm run dia -- 2026 2`: corre `part1` y `part2` contra `input.txt`.
 - `npm run typecheck`: chequeo de tipos.
 
-Rutina por día: pegar el input en `input.txt`, pegar el ejemplo en el test, resolver, completar `notas.md`.
+Rutina por día: pegar el input en `input.txt`, armar un caso propio en el test (no el ejemplo del enunciado), resolver, completar `notas.md`.
 
 ## Cómo funciona
 

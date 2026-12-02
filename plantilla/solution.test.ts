@@ -2,13 +2,14 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { part1, part2 } from "./solution.ts";
 
-// Pegar acá el ejemplo del enunciado y su resultado esperado, y sacar el skip.
-const ejemplo = ``;
+// Armar acá un caso propio, chico y verificable a mano, y sacar el skip.
+// No pegar el ejemplo del enunciado: el autor pide no publicar el texto de los puzzles.
+const caso = ``;
 
-test("parte 1: ejemplo del enunciado", { skip: "falta el ejemplo" }, () => {
-  assert.equal(part1(ejemplo), 0);
+test("parte 1: caso propio", { skip: "falta el caso" }, () => {
+  assert.equal(part1(caso), 0);
 });
 
-test("parte 2: ejemplo del enunciado", { skip: "falta el ejemplo" }, () => {
-  assert.equal(part2(ejemplo), 0);
+test("parte 2: caso propio", { skip: "falta el caso" }, () => {
+  assert.equal(part2(caso), 0);
 });
